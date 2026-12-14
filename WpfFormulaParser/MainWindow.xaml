@@ -1,0 +1,47 @@
+﻿<Window x:Class="WpfFormulaParser.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfFormulaParser"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Верхняя панель: управление столбцами и файлами -->
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+            <Button Content="+ Добавить столбец" Click="AddColumn_Click" Padding="10,5"/>
+            <Button Content="Сохранить JSON" Click="SaveJson_Click" Padding="10,5" Margin="10,0,0,0"/>
+            <Button Content="Загрузить JSON" Click="LoadJson_Click" Padding="10,5" Margin="5,0,0,0"/>
+
+            <TextBlock Text="Индексы строк слева (0, 1, 2...). Изменения пересчитываются автоматически." 
+                       VerticalAlignment="Center" Margin="15,0,0,0" Foreground="Gray"/>
+        </StackPanel>
+
+        <!-- Таблица с формулами и коэффициентами -->
+        <DataGrid x:Name="FormulaGrid" Grid.Row="1" AutoGenerateColumns="True" 
+                  CanUserAddRows="True" SelectionUnit="Cell"
+                  LoadingRow="FormulaGrid_LoadingRow"/>
+
+        <!-- Нижняя панель расчета -->
+        <Border Grid.Row="2" BorderBrush="#CCCCCC" BorderThickness="1" CornerRadius="4" Padding="10" Margin="0,10,0,0" Background="#F9F9F9">
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                <TextBlock Text="Индекс строки:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+                <TextBox x:Name="RowIndexBox" Width="50" Text="0" VerticalContentAlignment="Center" Padding="4" TextChanged="Input_TextChanged"/>
+
+                <TextBlock Text="Значение X:" VerticalAlignment="Center" Margin="15,0,5,0"/>
+                <TextBox x:Name="XValueBox" Width="80" Text="2" VerticalContentAlignment="Center" Padding="4" TextChanged="Input_TextChanged"/>
+
+                <Button Content="Calc" Click="Calc_Click" Width="80" Margin="15,0,0,0" Padding="5" FontWeight="Bold"/>
+
+                <TextBlock x:Name="ResultText" Text="Результат: —" VerticalAlignment="Center" 
+                           Margin="20,0,0,0" FontSize="15" FontWeight="Bold" Foreground="#005A9E"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

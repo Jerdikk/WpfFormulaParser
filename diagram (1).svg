@@ -1,0 +1,58 @@
+<svg class="dark " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1838.29 100.7" width="1838.29" height="100.7" id="m12da96__root" data-diagram-type="flowchart">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .t-label{font-size:13px;font-weight:500}.mercat .m-rt-italic{font-style:italic}</style>
+  <style data-mercat-style="theme-light">#m12da96__root{--m-text:#1f1f1f;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775}</style>
+  <style data-mercat-style="theme-dark">#m12da96__root.dark{--m-text:#e3e3e3;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f}</style>
+  <g class="mercat mercat-flowchart" transform="translate(-35, -99.65)">
+    <defs>
+      <marker id="m12da96__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g class="m-node m-edge" id="m12da96__edge__A__B__0" data-role="connector">
+      <path d="M 203.41 150 L 262.06 150" class="m-path" marker-end="url(#m12da96__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m12da96__edge__B__C__0" data-role="connector">
+      <path d="M 494.32 150 L 552.97 150" class="m-path" marker-end="url(#m12da96__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m12da96__edge__C__D__0" data-role="connector">
+      <path d="M 833.31 150 L 891.96 150" class="m-path" marker-end="url(#m12da96__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m12da96__edge__D__E__0" data-role="connector">
+      <path d="M 1125.79 150 L 1184.44 150" class="m-path" marker-end="url(#m12da96__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m12da96__edge__E__F__0" data-role="connector">
+      <path d="M 1364.83 150 L 1423.48 150" class="m-path" marker-end="url(#m12da96__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m12da96__edge__F__G__0" data-role="connector">
+      <path d="M 1641.95 150 L 1700.61 150" class="m-path" marker-end="url(#m12da96__mk-arrow)"/>
+    </g>
+    <g class="m-node m-node--rect" id="m12da96__node__A" data-role="vertex">
+      <rect x="50" y="123.1" width="153.41" height="53.8" class="m-shape"/>
+      <text x="126.7" y="150" class="m-label t-label" text-anchor="middle"><tspan x="126.7" dy="-8.45px">Строка формулы</tspan><tspan x="126.7" dy="16.9px">'(2</tspan><tspan class="m-rt-italic">3 + sqrt(16))</tspan><tspan>A + x'</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="m12da96__node__B" data-role="vertex">
+      <rect x="263.41" y="123.1" width="230.91" height="53.8" class="m-shape"/>
+      <text x="378.87" y="150" class="m-label t-label" text-anchor="middle"><tspan x="378.87" dy="-8.45px">Нормализация</tspan><tspan x="378.87" dy="16.9px">(удаление пробелов, ToLower)</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="m12da96__node__C" data-role="vertex">
+      <rect x="554.32" y="123.1" width="278.99" height="53.8" class="m-shape"/>
+      <text x="693.82" y="150" class="m-label t-label" text-anchor="middle"><tspan x="693.82" dy="-8.45px">Рекурсивный спуск</tspan><tspan x="693.82" dy="16.9px">(генерация RPN + поиск переменных)</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="m12da96__node__D" data-role="vertex">
+      <rect x="893.31" y="123.1" width="232.47" height="53.8" class="m-shape"/>
+      <text x="1009.55" y="150" class="m-label t-label" text-anchor="middle"><tspan x="1009.55" dy="-8.45px">Constant Folding</tspan><tspan x="1009.55" dy="16.9px">(сворачивание констант в 10)</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="m12da96__node__E" data-role="vertex">
+      <rect x="1185.79" y="114.65" width="179.04" height="70.7" class="m-shape"/>
+      <text x="1275.31" y="150" class="m-label t-label" text-anchor="middle"><tspan x="1275.31" dy="-16.9px">CompiledFormula</tspan><tspan x="1275.31" dy="16.9px">Bytecode: [10, A, *, x, +]</tspan><tspan x="1275.31" dy="16.9px">Vars: ['a', 'x']</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="m12da96__node__F" data-role="vertex">
+      <rect x="1424.83" y="123.1" width="217.12" height="53.8" class="m-shape"/>
+      <text x="1533.39" y="150" class="m-label t-label" text-anchor="middle"><tspan x="1533.39" dy="-8.45px">Evaluate(vars)</tspan><tspan x="1533.39" dy="16.9px">Стек на stackalloc double[64]</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="m12da96__node__G" data-role="vertex">
+      <rect x="1701.96" y="131.55" width="156.33" height="36.9" class="m-shape"/>
+      <text x="1780.12" y="150" class="m-label t-label" text-anchor="middle">Результат (double)</text>
+    </g>
+  </g>
+</svg>
