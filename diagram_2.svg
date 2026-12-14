@@ -45,37 +45,13 @@
       <line x1="53.25" y1="179" x2="53.25" y2="201" class="m-path bus-line"/>
     </g>
     <g class="m-node m-note" id="m79a727__note__a0" data-role="annotation">
-      <text x="15" y="25" class="m-label t-label annotation-text" text-anchor="start">FormulaGridApp/</text>
-    </g>
-    <g class="m-node m-note" id="m79a727__note__a1" data-role="annotation">
-      <text x="49" y="47" class="m-label t-label annotation-text" text-anchor="start">Core/</text>
-    </g>
-    <g class="m-node m-note" id="m79a727__note__a2" data-role="annotation">
-      <text x="83" y="69" class="m-label t-label annotation-text" text-anchor="start">OpCode.cs</text>
-    </g>
-    <g class="m-node m-note" id="m79a727__note__a3" data-role="annotation">
-      <text x="338" y="69" class="m-label t-label annotation-text" text-anchor="start"># Набор инструкций стековой виртуальной машины</text>
-    </g>
-    <g class="m-node m-note" id="m79a727__note__a4" data-role="annotation">
-      <text x="83" y="91" class="m-label t-label annotation-text" text-anchor="start">Instruction.cs</text>
-    </g>
-    <g class="m-node m-note" id="m79a727__note__a5" data-role="annotation">
-      <text x="338" y="91" class="m-label t-label annotation-text" text-anchor="start"># Структура команды байт-кода (readonly struct)</text>
-    </g>
-    <g class="m-node m-note" id="m79a727__note__a6" data-role="annotation">
-      <text x="83" y="113" class="m-label t-label annotation-text" text-anchor="start">CompiledFormula.cs</text>
-    </g>
-    <g class="m-node m-note" id="m79a727__note__a7" data-role="annotation">
-      <text x="338" y="113" class="m-label t-label annotation-text" text-anchor="start"># Исполняемый объект с гибридным стеком Span&lt;double&gt;</text>
-    </g>
+      <text x="15" y="25" class="m-label t-label annotation-text" text-anchor="start">WpfFormulaParser/</text>
+    </g>    
     <g class="m-node m-note" id="m79a727__note__a8" data-role="annotation">
       <text x="83" y="135" class="m-label t-label annotation-text" text-anchor="start">BytecodeFormulaCompiler.cs</text>
     </g>
     <g class="m-node m-note" id="m79a727__note__a9" data-role="annotation">
       <text x="338" y="135" class="m-label t-label annotation-text" text-anchor="start"># Рекурсивный парсер, оптимизатор и анализатор стека</text>
-    </g>
-    <g class="m-node m-note" id="m79a727__note__a10" data-role="annotation">
-      <text x="49" y="157" class="m-label t-label annotation-text" text-anchor="start">UI/</text>
     </g>
     <g class="m-node m-note" id="m79a727__note__a11" data-role="annotation">
       <text x="83" y="179" class="m-label t-label annotation-text" text-anchor="start">MainWindow.xaml</text>
